@@ -73,24 +73,24 @@ The file size limit is 5 GB. However, on slower networks, there is a chance the 
 2. Edit your video details, cover image, and privacy from your VideoPress library.
 
 == Changelog ==
-### 1.1.0 - 2022-11-22
+### 1.2.0-beta - 2022-12-02
+
 #### Added
-- Added Download, Details, Privacy, Rating and Dimensions panel to block.
-- Added file drop support also after first video on admin page.
-- Added rating control to the block's admin page details panel.
-- Added thumbnail selection from video frame on quick action and in edit details view for the admin page.
-- Added VideoPress feedback link to the VideoPress block.
+- Added a static image for when the block acts as an example in Editor inserter.
+- Added example image to the dynamic colors panel.
+- Implemented tracks control implementation.
 
 #### Changed
-- Allowed keyboard navigation on video quick actions.
-- Renamed "Match video title" setting for "Dynamic color" in block settings panel.
-- Updated Color Panel on block.
+
+- Updated tracks icon.
+- We now include videos with Site Default privacy setting on the search results.
+
+#### Removed
+- Removeed caption field from edit page.
 
 #### Fixed
-- Added Site Settings section for controlling site-wide privacy for videos.
-- Fixed an issue with private VideoPress videos timing out when script loading is delayed.
-- Fixed issue when setting video privacy.
-- Fixed recognition of Jetpack Complete plan.
-- Introduced a static list of video extensions allowed on VideoPress.
-- Mitigated video re-rendering flicker.
+- Fixed handling of chapters edition which previously overwrote existing video track file.
+- Fixed issue where video meta could not be saved on a WP.com simple site.
+- Fixed the thumbnail selection to allow selecting the last frame of the video.
+- Fixed video block conversion from core/video.
 
