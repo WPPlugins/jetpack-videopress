@@ -5,13 +5,13 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"automattic/jetpack-a8c-mc-stats": "^1.4.18",
-		"automattic/jetpack-assets": "^1.17.29",
-		"automattic/jetpack-connection": "^1.49.0",
+		"automattic/jetpack-assets": "^1.17.31",
+		"automattic/jetpack-connection": "^1.50.1",
 		"automattic/jetpack-device-detection": "^1.4.23",
-		"automattic/jetpack-logo": "^1.5.20",
+		"automattic/jetpack-logo": "^1.5.21",
 		"automattic/jetpack-partner": "^1.7.21",
 		"automattic/jetpack-redirect": "^1.7.23",
-		"automattic/jetpack-status": "^1.15.4"
+		"automattic/jetpack-status": "^1.16.1"
 	},
 	"require-dev": {
 		"brain/monkey": "2.6.1",
@@ -38,6 +38,10 @@
 		],
 		"test-php": [
 			"@composer phpunit"
+		],
+		"watch": [
+			"Composer\\Config::disableProcessTimeout",
+			"pnpm run watch"
 		]
 	},
 	"minimum-stability": "dev",
