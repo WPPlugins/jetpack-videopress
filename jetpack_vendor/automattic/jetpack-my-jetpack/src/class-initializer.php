@@ -32,7 +32,7 @@ class Initializer {
 	 *
 	 * @var string
 	 */
-	const PACKAGE_VERSION = '3.9.0.1';
+	const PACKAGE_VERSION = '4.0.2';
 
 	/**
 	 * HTML container ID for the IDC screen on My Jetpack page.
@@ -75,6 +75,9 @@ class Initializer {
 
 		// Sets up JITMS.
 		JITM::configure();
+
+		// Add "Activity Log" menu item.
+		Activitylog::init();
 
 		/**
 		 * Fires after the My Jetpack package is initialized

@@ -27,7 +27,7 @@ class Identity_Crisis {
 	/**
 	 * Package Version
 	 */
-	const PACKAGE_VERSION = '0.11.0';
+	const PACKAGE_VERSION = '0.12.0';
 
 	/**
 	 * Instance of the object.
@@ -211,6 +211,10 @@ class Identity_Crisis {
 
 		if ( \Jetpack_Options::get_option( 'migrate_for_idc', false ) ) {
 			$query_args['migrate_for_idc'] = true;
+		}
+
+		if ( is_multisite() ) {
+			$query_args['multisite'] = true;
 		}
 
 		return add_query_arg( $query_args, $url );
@@ -1327,12 +1331,12 @@ class Identity_Crisis {
 			$secret = new URL_Secret();
 
 			$secret->create();
+
+			if ( $secret->exists() ) {
+				$response['url_secret'] = $secret->get_secret();
+			}
 		} catch ( Exception $e ) {
 			$response['url_secret_error'] = new WP_Error( 'unable_to_create_url_secret', $e->getMessage() );
-		}
-
-		if ( $secret->exists() ) {
-			$response['url_secret'] = $secret->get_secret();
 		}
 
 		return $response;
