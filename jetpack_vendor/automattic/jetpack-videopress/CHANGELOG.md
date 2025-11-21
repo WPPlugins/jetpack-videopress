@@ -5,6 +5,38 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.16] - 2025-11-21
+### Changed
+- Update package dependencies. [#46022]
+
+### Fixed
+- Phan: Address PhanPossiblyUndeclaredVariable violations. [#45911]
+
+## [0.32.15] - 2025-11-18
+### Changed
+- Update dependencies. [#45553]
+
+## [0.32.14] - 2025-11-17
+### Changed
+- Update package dependencies. [#45915] [#45958]
+
+## [0.32.13] - 2025-11-10
+### Changed
+- Replace icons removed from @wordpress/icons with alternatives. [#45760]
+- Update package dependencies. [#45737] [#45756]
+
+## [0.32.12] - 2025-11-03
+### Changed
+- Update package dependencies. [#45652]
+
+## [0.32.11] - 2025-10-27
+### Changed
+- Internal updates.
+
+## [0.32.10] - 2025-10-20
+### Changed
+- Update dependencies. [#45488]
+
 ## [0.32.9] - 2025-10-06
 ### Changed
 - Update package dependencies. [#45334] [#45335]
@@ -1756,6 +1788,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Created empty package [#24952]
 
+[0.32.16]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.15...v0.32.16
+[0.32.15]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.14...v0.32.15
+[0.32.14]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.13...v0.32.14
+[0.32.13]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.12...v0.32.13
+[0.32.12]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.11...v0.32.12
+[0.32.11]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.10...v0.32.11
+[0.32.10]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.9...v0.32.10
 [0.32.9]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.8...v0.32.9
 [0.32.8]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.7...v0.32.8
 [0.32.7]: https://github.com/Automattic/jetpack-videopress/compare/v0.32.6...v0.32.7
